@@ -196,6 +196,19 @@ nav a:hover {
     color: #ee978a;
 }
 
+.par1, .par2, .par3, .par4, .par5 {
+    background-color: #e682f7;
+    border: 8px solid #82379f;
+    border-radius: 16px;
+    margin: 15px;
+    padding: 20px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
 .image_one {
     height: 800px;
     width: auto;
