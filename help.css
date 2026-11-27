@@ -118,6 +118,7 @@ header {
 .videos iframe {
     width: 100%;
     display: block;
+    border: none;
 }
 
 .side_bar {
