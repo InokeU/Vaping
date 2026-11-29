@@ -39,12 +39,13 @@ h3 {
 
 }
 
-p, a, ul {
+p, a, ul, h2, h1, h3 {
 
     font-size: 18px;
     text-decoration: none;
-    letter-spacing: 1.5px;
-  
+    letter-spacing: 0.09em;
+    line-height: 1.8;
+
 }
 
 a {
