@@ -54,8 +54,8 @@ a {
 }
 
 nav a:hover {
-    background-color: #feffb1;
-    color: #ff8077;
+    background-color: #ffdd6d;
+    color: #ff574b;
 }
 
 .container {
@@ -81,11 +81,11 @@ nav a:hover {
 
 .section_header h2 {
 
-    background-color:#eaa7ff;
+    background-color:#b159b6;
     text-align: center;
     font-size: 32px;
     font-style: italic;
-    color: black;
+    color: white;
 }
 
 .content {
@@ -94,7 +94,7 @@ nav a:hover {
     grid-template-columns: 1fr;
     min-height: 700px;
     gap: 10px;
-    background-color: #ffe0db;
+    background-color: #ffb9f9;
     border-radius: 16px;
 }
 
@@ -112,7 +112,7 @@ nav a:hover {
 }
 
 .paragraph_one {
-    background-color: #f6c6fa;
+    background-color: #ec89e3;
     padding: 50px;
     border-radius: 16px;
 }
@@ -132,7 +132,7 @@ nav a:hover {
 .paragraph_three {
 
     text-align: center;
-    background-color:#f6c6fa;
+    background-color:#ec89e3;
     border-radius: 16px;
 
 }
@@ -150,24 +150,17 @@ body {
     background-color: rgb(255, 255, 255);
 }
 
-.footer {
-    text-align: center;
-    background-color: #ffcb52;
-    padding: 20px 0 20px 0;
-    font-style: italic;
-}
-
 header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color:  #ffdbfc;
+    background-color:  #f762ea;
     padding: 5px 15px;
 }
 
 .section_header {
 
-    background-color: #eaa7ff;
+    background-color: #b159b6;
     text-align: center;
     padding: 5px 10px;
 
@@ -185,21 +178,17 @@ header {
 }
 
 .paragraph_two {
-    background-color:#f6c6fa;
+    background-color:#b159b6;
+    color: white;
     justify-content: center;
     text-align: center;
     padding: 50px;
     border-radius: 16px;
 }
 
-nav a:hover {
-    background-color: rgb(255, 255, 126);
-    color: #ee978a;
-}
-
 .par1, .par2, .par3, .par4, .par5 {
-    background-color: #e682f7;
-    border: 8px solid #82379f;
+    background-color: #ed8fed;
+    border: 8px solid #b450ca;
     border-radius: 16px;
     margin: 15px;
     padding: 20px auto;
@@ -229,7 +218,8 @@ body {
 .footer {
     margin-top: 15px;
     text-align: center;
-    background-color: #d790f3;
+    background-color: #b159b6;
+    color: white;
     padding: 20px 0 20px 0;
     font-style: italic;
 }
