@@ -54,13 +54,13 @@ a {
 }
 
 aside a:hover {
-    background-color: #feffb1;
-    color: #ff8077;
+    background-color: #ffdd6d;
+    color: #ff574b;
 }
 
 nav a:hover {
-    background-color: #feffb1;
-    color: #ff8077;
+    background-color: #ffdd6d;
+    color: #ff574b;
 }
 
 aside ul {
@@ -96,7 +96,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #ffdbfc;
+    background-color: #f762ea;
     padding: 5px 15px;
 }
 
@@ -126,7 +126,8 @@ header {
     max-width: 500px;
     min-height: 255px;
 
-    background-color: #fbd0ff;
+    background-color: #b159b6;
+    color: white;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -144,14 +145,14 @@ header {
 
 .section_header_one {
 
-    background-color: #eaa7ff;
+    background-color: #f762ea;
     padding: 5px 10px;
 
 }
 
 .section_header_one h2 {
 
-    background-color: #eaa7ff;
+    background-color: #f762ea;
     text-align: center;
     font-size: 32px;
     font-style: italic;
@@ -164,7 +165,7 @@ header {
     grid-template-columns: 0.5fr 2fr 1fr;
     min-height: 700px;
     gap: 10px;
-    background-color: #f8a5ff;
+    background-color: #ffb9f9;
     border-radius: 16px;
 }
 
@@ -182,7 +183,7 @@ header {
 }
 
 .paragraph_one,.paragraph_two {
-    background-color: #f6c6fa;
+    background-color: #ec89e3;
     display: flex;
     flex-direction: column;
     flex: 1;
@@ -244,8 +245,8 @@ header {
     align-items: center;
     text-align: center;
     padding: 20px;
-    border: 6px solid #f371ff;
-    background-color: #f7a3ff;
+    border: 6px solid #b450ca;
+    background-color: #ed8fed;
     box-sizing: border-box;
 }
 
@@ -297,7 +298,7 @@ header {
 }
 
 .fun_facts {
-    background-color: #de8ce6;
+    background-color: #ec89e3;
     width: 100%;
     align-items: center;
     height: auto;
@@ -330,7 +331,7 @@ nav a {
 
 .side_bar {
 
-    background-color: #fbd0ff;
+    background-color: #f16ee6;
     padding: 30px;
 
 }
@@ -341,7 +342,8 @@ body {
 
 .footer {
     text-align: center;
-    background-color: #d790f3;
+    background-color: #b159b6;
+    color: white;
     padding: 20px 0 20px 0;
     font-style: italic;
 }
